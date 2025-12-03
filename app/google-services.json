@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707152047619",
+    "project_id": "studyhub-e4ab4",
+    "storage_bucket": "studyhub-e4ab4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707152047619:android:8d9b9ad3332a310f3d6836",
+        "android_client_info": {
+          "package_name": "com.sinwifi.studyhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXFvc5jlqc-6StNt5wtfBCuqFsb64sxpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

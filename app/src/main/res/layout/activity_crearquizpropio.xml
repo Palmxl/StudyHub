@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F6FAFC"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="20dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Botón de volver -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnVolver"
+                android:text="← Volver"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1565C0"
+                android:padding="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@android:drawable/ic_media_previous"
+                android:drawablePadding="8dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:elevation="4dp"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+        <!-- Título -->
+        <TextView
+            android:text="Crear Quiz Propio"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0A3D62"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Nombre del Quiz -->
+        <TextView
+            android:text="Título del Quiz:"
+            android:textSize="16sp"
+            android:textColor="#1E272E"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etTituloQuiz"
+            android:hint="Ej: Quiz de Historia Universal"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Pregunta -->
+        <TextView
+            android:text="Pregunta:"
+            android:textSize="16sp"
+            android:textColor="#1E272E"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etPregunta"
+            android:hint="Escribe la pregunta"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Opciones -->
+        <TextView
+            android:text="Opciones de respuesta:"
+            android:textSize="16sp"
+            android:textColor="#1E272E"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etOpcion1"
+            android:hint="Opción 1"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etOpcion2"
+            android:hint="Opción 2"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etOpcion3"
+            android:hint="Opción 3"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etOpcion4"
+            android:hint="Opción 4"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Seleccionar respuesta correcta -->
+        <TextView
+            android:text="Selecciona la respuesta correcta:"
+            android:textSize="16sp"
+            android:textColor="#1E272E"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Spinner
+            android:id="@+id/spnRespuestaCorrecta"
+            android:background="@drawable/rounded_input"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Botones -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnAgregarPregunta"
+                android:text="Agregar Pregunta"
+                android:backgroundTint="#0A3D62"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnFinalizarQuiz"
+                android:text="Finalizar Quiz"
+                android:backgroundTint="#20BF6B"
+                android:textColor="#FFFFFF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

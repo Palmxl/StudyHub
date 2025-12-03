@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="sh_bg">#FFFFFFFF</color>          <!-- Fondo -->
+    <color name="sh_primary">#FF111A3A</color>     <!-- Azul oscuro -->
+    <color name="sh_on_primary">#FFFFFFFF</color>  <!-- Texto sobre primario -->
+    <color name="sh_accent">#FF28D7C4</color>      <!-- Verde agua (borde) -->
+    <color name="sh_on_surface">#FF212121</color>  <!-- Texto normal -->
+    <color name="sh_outline">#1F111A3A</color>     <!-- Borde suave -->
+</resources>
